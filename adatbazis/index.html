@@ -2,6 +2,7 @@
 <html lang="hu">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="../assets/akademiak.svg" type="image/svg+xml">
 <title>Access és SQL kezdőknek | Adatbázis-akadémia</title>
 <meta name="description" content="A kurzusjelentkezéstől a nyomtatható névsorig. 12 lecke, animált kapcsolati ábrák, 20 interaktív SQL-feladat és letölthető Excel-minta.">
 <meta name="theme-color" content="#5d48d9">
@@ -304,6 +305,15 @@ details.extra{border:1px solid var(--line);border-radius:11px;margin:12px 0}
 @media(max-width:720px){.relgrid{padding-right:18px;grid-template-columns: minmax(0,1fr) max(34px,14%) minmax(0,1fr)}.relgrid .e0{margin-top:24px}.relgrid .e2{margin-top:46px}.mapbox:has(.relgrid){padding-inline:9px}.mapbox .entity div{line-height:1.28}}
 @media print{.rellines .on path{animation:none}.relgrid{break-inside:avoid}.relgrid .edge{display:flex}.relgrid svg.rellines{display:none}.relgrid{grid-template-rows:auto 52px auto}.relgrid .e2,.relgrid .e0{margin:0}}
 
+
+.brandgroup{display:grid;grid-template-rows:auto auto;align-content:center;position:relative;padding-left:47px;flex-shrink:0}
+.brandgroup .brand{line-height:1.24;font-size:1.2rem}
+.brandgroup .brand svg{position:absolute;left:0;top:50%;transform:translateY(-50%)}
+.familylink{display:inline-flex;gap:4px;align-items:center;color:#5943ca;font-size:.81rem;line-height:1.3;font-weight:700;width:max-content;padding:3px 0}
+.familylink:hover{text-decoration:underline}
+@media(max-width:850px){.brandgroup{padding-left:40px}.brandgroup .brand{font-size:1.06rem}.brandgroup .brand svg{width:32px;height:32px}}
+@media(max-width:715px){header .top{padding-top:10px}}
+@media(max-width:375px){.brandgroup{padding-left:35px}.brandgroup .brand{font-size:1rem}.brandgroup .brand svg{width:28px;height:28px}}
 </style>
 </head>
 <body>
@@ -662,7 +672,7 @@ const table=data=>'<div class="scroll"><table><thead><tr>'+data[0].map(t=>'<th s
 const extra=(label,content,opened=false)=>'<details class="extra"'+(opened?' open':'')+'><summary>'+label+'</summary><div>'+content+'</div></details>';
 const both=()=>Object.entries(seed).map(([k,rs])=>'<p class="caption">'+k+' ('+(rs.length-1)+' sor)</p>'+table(rs)).join('');
 function renderTop(active){
- $('header').innerHTML='<div class="top box"><a class="brand" href="#ut">'+logo+'Adatbázis-akadémia</a><nav aria-label="Főmenü">'+[['ut','BookOpen','Tanulási út'],['sql','SquareTerminal','SQL-gyakorló'],['forrasok','Library','Forrástár']].map(([key,ic,label])=>'<a href="#'+key+'" '+(active===key?'aria-current="page" class="active"':'')+'>'+icon(ic)+label+'</a>').join('')+'</nav><a aria-label="Mentett források" class="navend '+(active==='mentett'?'active':'')+'" href="#mentett">'+icon('Bookmark')+'<span class="navtxt">Mentett</span>'+(state.stars.length?'<span class="count">'+state.stars.length+'</span>':'')+'</a></div>';
+ $('header').innerHTML='<div class="top box"><div class="brandgroup"><a class="familylink" href="../"><svg width="15" height="15" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12H3m7-7-7 7 7 7"/></svg>Akadémiák</a><a class="brand" href="#ut">'+logo+'Adatbázis-akadémia</a></div><nav aria-label="Főmenü">'+[['ut','BookOpen','Tanulási út'],['sql','SquareTerminal','SQL-gyakorló'],['forrasok','Library','Forrástár']].map(([key,ic,label])=>'<a href="#'+key+'" '+(active===key?'aria-current="page" class="active"':'')+'>'+icon(ic)+label+'</a>').join('')+'</nav><a aria-label="Mentett források" class="navend '+(active==='mentett'?'active':'')+'" href="#mentett">'+icon('Bookmark')+'<span class="navtxt">Mentett</span>'+(state.stars.length?'<span class="count">'+state.stars.length+'</span>':'')+'</a></div>';
 }
 function portal(k,shortlabel='',sub='',badge=''){
  const [org,title,url,desc,lang='HU']=sources[k];

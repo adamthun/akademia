@@ -1,4 +1,91 @@
 <!doctype html>
-<html lang="hu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Akadémia</title><meta http-equiv="refresh" content="0;url=./adatbazis/"></head>
-<body><p><a href="./adatbazis/">Adatbázis-akadémia – Access és SQL kezdőknek</a></p></body></html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Akadémiák | Gyakorlati tananyagok</title>
+  <meta name="description" content="Önállóan bejárható tananyagok, példák és gyakorlófeladatok. Az Adatbázis-akadémián az Access és az SQL alapjait sajátíthatod el.">
+  <meta name="theme-color" content="#5d48d9">
+  <link rel="icon" href="assets/akademiak.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/akademiak.css">
+  <script defer src="assets/akademiak.js"></script>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M9 9a3 3 0 1 1 4.5 2.6C12.2 12.4 12 13 12 14m0 3h.01"/></symbol>
+    <symbol id="share" viewBox="0 0 24 24"><path d="M12 15V2m-5 5 5-5 5 5M6 10H4a1 1 0 0 0-1 1v8a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-8a1 1 0 0 0-1-1h-2"/></symbol>
+    <symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4Q16 3 12 6v15"/></symbol>
+    <symbol id="level" viewBox="0 0 24 24"><path d="M5 19v-4m7 4V9m7 10V4" stroke-width="3.5"/></symbol>
+    <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 6.5V12l3.5 2"/></symbol>
+    <symbol id="graph" viewBox="0 0 24 24"><rect x="8" y="2" width="8" height="6" rx="1.25"/><rect x="2" y="16" width="7" height="6" rx="1.25"/><rect x="15" y="16" width="7" height="6" rx="1.25"/><path d="M12 8v4m-6.5 4v-4h13v4"/></symbol>
+    <symbol id="terminal" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="18" rx="3"/><path d="m6.5 8 4 4-4 4m6.5 0h4.5"/></symbol>
+    <symbol id="library" viewBox="0 0 24 24"><path d="M3 4v16M7 4v16m4-15v15m3-15 4-1 4 15-4 1Z"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M3 16v3q0 2 2 2h14q2 0 2-2v-3"/></symbol>
+    <symbol id="device" viewBox="0 0 24 24"><rect x="2" y="3" height="14" width="20" rx="2"/><path d="M12 17v4m-4 0h8M8 10l3 3 5-6"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+  </svg>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="./"><img src="assets/akademiak.svg" width="39" height="39" alt="">Akadémiák</a>
+      <nav aria-label="Segítség és megosztás" hidden>
+        <button data-dialog="guide" aria-label="Hogyan működik?"><svg aria-hidden="true"><use href="#help"/></svg><span>Hogyan működik?</span></button>
+        <button data-dialog="sharing" class="share" aria-label="Megosztás"><svg aria-hidden="true"><use href="#share"/></svg><span>Megosztás</span></button>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <h1>Tanulj a saját <span>tempódban<svg viewBox="0 0 260 15" preserveAspectRatio="none" aria-hidden="true"><path d="M3 12Q112 -5 257 9Q121 3 3 15Z"/></svg></span></h1>
+    <p class="intro">Rövid leckék, interaktív példák és önálló feladatok.</p>
+    <section aria-label="Elérhető akadémiák" id="academies">
+      <article class="academy" aria-labelledby="db-title" data-storage="akademia-adult-v3" data-total="12">
+        <div class="feature">
+          <div class="info">
+            <ul class="stats">
+              <li><svg aria-hidden="true"><use href="#level"/></svg>Kezdő szint</li>
+              <li><svg aria-hidden="true"><use href="#book"/></svg>12 lecke</li>
+              <li><svg aria-hidden="true"><use href="#clock"/></svg>5 óra 20 perc</li>
+            </ul>
+            <h2 id="db-title"><a class="course" href="./adatbazis/">Adatbázis-akadémia</a></h2>
+            <p class="subject">Access és SQL kezdőknek</p>
+            <p class="description">Hányan jelentkeztek fotózásra? Van még hely a főzőtanfolyamon? Építsd fel egy felnőttképző központ adatbázisát, és keresd meg a válaszokat!</p>
+            <div class="actions">
+              <a class="primary" href="./adatbazis/">Akadémia megnyitása<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+              <a class="lesson" href="./adatbazis/#lecke/1" data-lesson="./adatbazis/#lecke/"><svg aria-hidden="true"><use href="#book"/></svg><span>Első lecke</span></a>
+            </div>
+            <div class="progress" hidden><progress max="12" value="0" aria-label="Elvégzett leckék"></progress><span></span></div>
+          </div>
+          <div class="art"><img src="assets/adatbazis.svg" width="530" height="342" alt=""></div>
+        </div>
+        <section class="shortcuts" aria-labelledby="db-shortcuts">
+          <h3 id="db-shortcuts">Gyorslinkek</h3>
+          <div class="links">
+            <a href="./adatbazis/#lecke/3"><i><svg aria-hidden="true"><use href="#graph"/></svg></i><div>Kapcsolati ábra<small>A négy tábla kapcsolata</small></div></a>
+            <a href="./adatbazis/#sql"><i><svg aria-hidden="true"><use href="#terminal"/></svg></i><div>SQL-gyakorló<small>20 interaktív feladat</small></div></a>
+            <a href="./adatbazis/#forrasok"><i><svg aria-hidden="true"><use href="#library"/></svg></i><div>Forrástár<small>48 magyar és angol forrás</small></div></a>
+            <a href="./adatbazis/Felnottkepzes.xlsx" download><i><svg aria-hidden="true"><use href="#download"/></svg></i><div>Mintaadatok<small>Excel-fájl az Accesshez</small></div></a>
+          </div>
+        </section>
+      </article>
+    </section>
+  </main>
+  <footer class="wrap"><svg aria-hidden="true"><use href="#device"/></svg><span>A haladásodat ez a böngésző jegyzi meg. A tanuláshoz nincs szükség regisztrációra.</span></footer>
+  <dialog id="guide" aria-labelledby="guide-title">
+    <form method="dialog"><button aria-label="Bezárás"><svg aria-hidden="true"><use href="#close"/></svg></button></form>
+    <h2 id="guide-title">Hogyan működik?</h2>
+    <h3>Hol kezdjem?</h3>
+    <p>Az „Akadémia megnyitása” gombbal áttekintheted a teljes tanulási utat. Ha máris kipróbálnád az első példát, válaszd az „Első lecke” hivatkozást.</p>
+    <h3>Mit kell telepítenem?</h3>
+    <p>Az ábrák és az SQL-gyakorló böngészőben működnek. Az Access-feladatokhoz Windows és a Microsoft Access asztali változata szükséges. A hozzájuk tartozó Excel-fájlt a Mintaadatok linkről töltheted le.</p>
+    <h3>Hogyan folytathatom?</h3>
+    <p>Jelöld késznek az elvégzett leckéket. Ugyanezen a gépen és böngészőben visszatérve folytathatod a tanulást. Privát ablak bezárásakor vagy a webhelyadatok törlésekor a mentés elveszhet.</p>
+  </dialog>
+  <dialog id="sharing" aria-labelledby="share-title">
+    <form method="dialog"><button aria-label="Bezárás"><svg aria-hidden="true"><use href="#close"/></svg></button></form>
+    <h2 id="share-title">Megosztás</h2>
+    <p>Küldd el a teljes gyűjteményt vagy egy akadémia közvetlen linkjét. A haladásod a saját böngésződben marad.</p>
+    <div id="urls"></div>
+    <div id="notice" role="status"></div>
+  </dialog>
+</body>
+</html>
